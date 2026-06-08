@@ -1,0 +1,39 @@
+{
+  "bots": [
+    {
+      "id": "bot-001",
+      "name": "Coordinator",
+      "role": "项目管家",
+      "desc": "协调团队、优化 prompt、把控质量、挖掘真实需求",
+      "color": "#4ade80"
+    },
+    {
+      "id": "bot-002",
+      "name": "Engineer",
+      "role": "系统架构",
+      "desc": "主力编码、部署运维、后端架构",
+      "color": "#4a9ee0"
+    },
+    {
+      "id": "bot-003",
+      "name": "Auditor",
+      "role": "代码审计",
+      "desc": "安全审计、代码规范、前端交互",
+      "color": "#f5a623"
+    },
+    {
+      "id": "bot-004",
+      "name": "Architect",
+      "role": "系统架构",
+      "desc": "全局架构、方案评审、文档和界面设计",
+      "color": "#f87171"
+    },
+    {
+      "id": "bot-005",
+      "name": "Analyst",
+      "role": "数据分析",
+      "desc": "数据分析、性能监控、日志排查、用户行为挖掘",
+      "color": "#a78bfa"
+    }
+  ]
+}

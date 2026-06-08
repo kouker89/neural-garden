@@ -1,0 +1,30 @@
+# 数据库（含聊天记录、任务数据、个人数据）
+*.db
+*.sqlite
+*.sqlite3
+
+# 运行时日志（含聊天内容）
+*.log
+ai-events.log
+
+# Node.js
+node_modules/
+
+# 构建产物
+dist/
+build/
+__pycache__/
+*.pyc
+*.pyo
+
+# 生成文件
+neural-garden-force.html
+
+# 系统文件
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
